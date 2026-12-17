@@ -73,9 +73,6 @@ int main(void)
     /* Enable global interrupts */
     __enable_irq();
 
-    /* Turn ON BLUE LED */
-    Cy_GPIO_Set(CYBSP_LED_BLUE_PORT, CYBSP_LED_BLUE_PIN);
-
     /* Put the CPU to Deep Sleep */
     for (;;)
     {
